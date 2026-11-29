@@ -1,22 +1,90 @@
-- repo: gentoo
-  srcname: dev-util/py-spy
-  visiblename: dev-util/py-spy
-  version: 0.4.1
+- repo: homebrew
+  srcname: py-spy
+  visiblename: py-spy
+  version: 0.4.4
+  origversion: null
+  status: newest
+  summary: Sampling profiler for Python programs
+- repo: homebrew
+  srcname: py-spy
+  visiblename: py-spy
+  version: HEAD
+  origversion: null
+  status: rolling
+  summary: Sampling profiler for Python programs
+- repo: gnuguix
+  srcname: py-spy
+  binname: py-spy
+  visiblename: py-spy
+  version: 0.4.2
   origversion: null
   status: outdated
   summary: Sampling profiler for Python programs
+- repo: alpine_edge
+  subrepo: testing
+  srcname: py-spy
+  binname: py-spy
+  visiblename: py-spy
+  version: 0.3.14
+  origversion: 0.3.14-r3
+  status: outdated
+  summary: Sampling profiler for Python programs
   maintainers:
-    - sam@gentoo.org
+    - messense@icloud.com
   licenses:
     - MIT
-    - Apache-2.0
-    - BSD-2
-    - BSD
-    - CDDL
-    - ISC
-    - Unicode-DFS-2016
-  categories:
-    - dev-util
+- repo: alpine_edge
+  subrepo: testing
+  srcname: py-spy
+  binname: py-spy-bash-completion
+  visiblename: py-spy-bash-completion
+  version: 0.3.14
+  origversion: 0.3.14-r3
+  status: outdated
+  summary: Bash completions for py-spy
+  maintainers:
+    - messense@icloud.com
+  licenses:
+    - MIT
+- repo: alpine_edge
+  subrepo: testing
+  srcname: py-spy
+  binname: py-spy-doc
+  visiblename: py-spy-doc
+  version: 0.3.14
+  origversion: 0.3.14-r3
+  status: outdated
+  summary: Sampling profiler for Python programs (documentation)
+  maintainers:
+    - messense@icloud.com
+  licenses:
+    - MIT
+- repo: alpine_edge
+  subrepo: testing
+  srcname: py-spy
+  binname: py-spy-fish-completion
+  visiblename: py-spy-fish-completion
+  version: 0.3.14
+  origversion: 0.3.14-r3
+  status: outdated
+  summary: Fish completions for py-spy
+  maintainers:
+    - messense@icloud.com
+  licenses:
+    - MIT
+- repo: alpine_edge
+  subrepo: testing
+  srcname: py-spy
+  binname: py-spy-zsh-completion
+  visiblename: py-spy-zsh-completion
+  version: 0.3.14
+  origversion: 0.3.14-r3
+  status: outdated
+  summary: Zsh completions for py-spy
+  maintainers:
+    - messense@icloud.com
+  licenses:
+    - MIT
 - repo: aur
   srcname: py-spy
   binname: py-spy
@@ -84,28 +152,45 @@
     - Unicode-DFS-2016
   categories:
     - dev-util
-- repo: gnuguix
-  srcname: py-spy
-  binname: py-spy
-  visiblename: py-spy
-  version: 0.4.2
-  origversion: null
-  status: outdated
-  summary: Sampling profiler for Python programs
-- repo: homebrew
-  srcname: py-spy
-  visiblename: py-spy
+- repo: gentoo
+  srcname: dev-util/py-spy
+  visiblename: dev-util/py-spy
   version: 0.4.4
   origversion: null
   status: newest
   summary: Sampling profiler for Python programs
-- repo: homebrew
-  srcname: py-spy
-  visiblename: py-spy
-  version: HEAD
+  maintainers:
+    - sam@gentoo.org
+  licenses:
+    - MIT
+    - Apache-2.0
+    - BSD-2
+    - BSD
+    - CDDL
+    - ISC
+    - Unicode-3.0
+    - ZLIB
+  categories:
+    - dev-util
+- repo: gentoo
+  srcname: dev-util/py-spy
+  visiblename: dev-util/py-spy
+  version: 0.4.1
   origversion: null
-  status: rolling
+  status: legacy
   summary: Sampling profiler for Python programs
+  maintainers:
+    - sam@gentoo.org
+  licenses:
+    - MIT
+    - Apache-2.0
+    - BSD-2
+    - BSD
+    - CDDL
+    - ISC
+    - Unicode-DFS-2016
+  categories:
+    - dev-util
 - repo: liguros_stable
   srcname: dev-util/py-spy
   visiblename: dev-util/py-spy
@@ -130,7 +215,7 @@
   visiblename: dev-util/py-spy
   version: 0.4.1
   origversion: null
-  status: outdated
+  status: legacy
   summary: Sampling profiler for Python programs
   maintainers:
     - sam@gentoo.org
@@ -161,6 +246,26 @@
     - CDDL
     - ISC
     - Unicode-DFS-2016
+  categories:
+    - dev-util
+- repo: liguros_develop
+  srcname: dev-util/py-spy
+  visiblename: dev-util/py-spy
+  version: 0.4.4
+  origversion: null
+  status: newest
+  summary: Sampling profiler for Python programs
+  maintainers:
+    - sam@gentoo.org
+  licenses:
+    - MIT
+    - Apache-2.0
+    - BSD-2
+    - BSD
+    - CDDL
+    - ISC
+    - Unicode-3.0
+    - ZLIB
   categories:
     - dev-util
 - repo: nix_stable_24_05
