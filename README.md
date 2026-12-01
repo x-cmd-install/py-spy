@@ -24,16 +24,6 @@ Total: **136,072** lines of code across **63** files in the top 5 languages.
 | Svg | 306 | 0 | 2 | 1 |
 | Toml | 76 | 0 | 10 | 2 |
 
-## OpenSSF Scorecard
-
-Overall score: **5.5 / 10**
-
-Lowest-scoring checks:
-
-- **Code-Review** (3/10) — Found 8/26 approved changesets -- score normalized to 3
-- **Token-Permissions** (0/10) — detected GitHub workflow tokens with excessive permissions
-- **CII-Best-Practices** (0/10) — no effort to earn an OpenSSF best practices badge detected
-
 ## Source
 
 - **Upstream**: <https://github.com/benfred/py-spy>
@@ -47,7 +37,7 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 15,674 · **Forks**: 562 · **Open issues**: 427 · **Contributors**: 64
+- **Stars**: 15,675 · **Forks**: 562 · **Open issues**: 427 · **Contributors**: 64
 
 ## Totals (cumulative)
 
@@ -57,12 +47,12 @@ Lowest-scoring checks:
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-10-31 | 2 | 8 | 3 | 1 | 0 | 10 |
-| last60d | 2026-10-01 | 2 | 26 | 4 | 2 | 1 | 29 |
-| 90d | 2026-09-01 | 2 | 28 | 5 | 3 | 2 | 39 |
-| last180d | 2026-06-03 | 2 | 33 | 10 | 3 | 4 | 39 |
-| 360d | 2025-12-05 | 3 | 48 | 17 | 8 | 9 | 55 |
-| last720d | 2024-12-10 | 4 | 77 | 23 | 19 | 34 | 87 |
+| 30d | 2026-11-01 | 2 | 8 | 3 | 1 | 0 | 10 |
+| last60d | 2026-10-02 | 2 | 24 | 4 | 2 | 1 | 29 |
+| 90d | 2026-09-02 | 2 | 28 | 5 | 3 | 2 | 39 |
+| last180d | 2026-06-04 | 2 | 33 | 10 | 3 | 4 | 39 |
+| 360d | 2025-12-06 | 3 | 48 | 17 | 8 | 9 | 55 |
+| last720d | 2024-12-11 | 4 | 76 | 23 | 19 | 34 | 87 |
 
 ## Release assets
 
@@ -96,4 +86,4 @@ Install metadata for py-spy lives in the [x-cmd/install](https://github.com/x-cm
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261130.yml` · 2026-11-30T11:18:18Z._
+_Snapshot: `data/card/261201.yml` · 2026-12-01T17:21:58Z._
