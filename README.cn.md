@@ -24,6 +24,16 @@ x install py-spy
 | Svg | 306 | 0 | 2 | 1 |
 | Toml | 76 | 0 | 10 | 2 |
 
+## OpenSSF Scorecard 评分
+
+总评分: **5.5 / 10**
+
+评分最低的几项:
+
+- **Code-Review** (3/10) — Found 8/26 approved changesets -- score normalized to 3
+- **Token-Permissions** (0/10) — detected GitHub workflow tokens with excessive permissions
+- **CII-Best-Practices** (0/10) — no effort to earn an OpenSSF best practices badge detected
+
 ## 源代码
 
 - **上游仓库**: <https://github.com/benfred/py-spy>
@@ -37,7 +47,7 @@ x install py-spy
 
 ## 流行度
 
-- **Star**: 15,677 · **Fork**: 564 · **开放 issue**: 427 · **贡献者**: 64
+- **Star**: 15,679 · **Fork**: 564 · **开放 issue**: 427 · **贡献者**: 64
 
 ## 累计统计
 
@@ -47,12 +57,12 @@ x install py-spy
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-03 | 1 | 7 | 4 | 0 | 0 | 10 |
-| last60d | 2026-10-04 | 2 | 24 | 6 | 2 | 1 | 29 |
-| 90d | 2026-09-04 | 2 | 28 | 7 | 3 | 2 | 39 |
-| last180d | 2026-06-06 | 2 | 33 | 12 | 3 | 4 | 39 |
-| 360d | 2025-12-08 | 3 | 48 | 19 | 8 | 9 | 55 |
-| last720d | 2024-12-13 | 4 | 76 | 25 | 19 | 34 | 87 |
+| 30d | 2026-11-04 | 1 | 6 | 4 | 0 | 0 | 10 |
+| last60d | 2026-10-05 | 2 | 23 | 6 | 2 | 1 | 29 |
+| 90d | 2026-09-05 | 2 | 28 | 7 | 3 | 2 | 39 |
+| last180d | 2026-06-07 | 2 | 33 | 12 | 3 | 4 | 39 |
+| 360d | 2025-12-09 | 3 | 48 | 19 | 7 | 9 | 55 |
+| last720d | 2024-12-14 | 4 | 76 | 25 | 19 | 34 | 87 |
 
 ## Release 资产
 
@@ -86,4 +96,4 @@ py-spy 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) �
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261203.yml` · 2026-12-03T00:31:50Z._
+_数据快照: `data/card/261204.yml` · 2026-12-04T02:51:23Z._
