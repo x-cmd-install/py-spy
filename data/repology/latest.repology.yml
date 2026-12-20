@@ -1,17 +1,3 @@
-- repo: homebrew
-  srcname: py-spy
-  visiblename: py-spy
-  version: 0.4.4
-  origversion: null
-  status: newest
-  summary: Sampling profiler for Python programs
-- repo: homebrew
-  srcname: py-spy
-  visiblename: py-spy
-  version: HEAD
-  origversion: null
-  status: rolling
-  summary: Sampling profiler for Python programs
 - repo: gnuguix
   srcname: py-spy
   binname: py-spy
@@ -89,9 +75,9 @@
   srcname: py-spy
   binname: py-spy
   visiblename: py-spy
-  version: 0.4.2
-  origversion: 0.4.2-1
-  status: outdated
+  version: 0.4.4
+  origversion: 0.4.4-1
+  status: newest
   summary: Sampling profiler for Python programs
   maintainers:
     - yigits@aur
@@ -126,7 +112,7 @@
   binname: py-spy
   visiblename: devel/py-spy
   version: 0.4.4
-  origversion: null
+  origversion: 0.4.4_1
   status: newest
   summary: Sampling profiler for Python programs
   maintainers:
@@ -191,6 +177,20 @@
     - Unicode-DFS-2016
   categories:
     - dev-util
+- repo: homebrew
+  srcname: py-spy
+  visiblename: py-spy
+  version: 0.4.4
+  origversion: null
+  status: newest
+  summary: Sampling profiler for Python programs
+- repo: homebrew
+  srcname: py-spy
+  visiblename: py-spy
+  version: HEAD
+  origversion: null
+  status: rolling
+  summary: Sampling profiler for Python programs
 - repo: liguros_stable
   srcname: dev-util/py-spy
   visiblename: dev-util/py-spy
@@ -321,6 +321,17 @@
   summary: Sampling profiler for Python programs
   maintainers:
     - daiderd@gmail.com
+  licenses:
+    - MIT
+- repo: nix_stable_26_11
+  srcname: py-spy
+  visiblename: py-spy
+  version: 0.4.4
+  origversion: null
+  status: newest
+  summary: Sampling profiler for Python programs
+  maintainers:
+    - gaetan@glepage.com
   licenses:
     - MIT
 - repo: nix_unstable
