@@ -47,22 +47,22 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 15,700 · **Forks**: 568 · **Open issues**: 427 · **Contributors**: 64
+- **Stars**: 15,700 · **Forks**: 569 · **Open issues**: 427 · **Contributors**: 64
 
 ## Totals (cumulative)
 
-- **Releases**: 25 · **Merged PRs**: 340 · **Open PRs**: 49 · **Closed issues**: 241 · **Open issues**: 186 · **Commits**: 605
+- **Releases**: 25 · **Merged PRs**: 340 · **Open PRs**: 52 · **Closed issues**: 241 · **Open issues**: 186 · **Commits**: 605
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-21 | 0 | 0 | 3 | 0 | 0 | 0 |
-| last60d | 2026-10-22 | 2 | 10 | 6 | 2 | 0 | 13 |
-| 90d | 2026-09-22 | 2 | 26 | 7 | 2 | 1 | 39 |
-| last180d | 2026-06-24 | 2 | 31 | 13 | 3 | 4 | 39 |
-| 360d | 2025-12-26 | 3 | 48 | 19 | 7 | 9 | 55 |
-| last720d | 2024-12-31 | 4 | 74 | 26 | 19 | 33 | 87 |
+| 30d | 2026-11-22 | 0 | 0 | 6 | 0 | 0 | 0 |
+| last60d | 2026-10-23 | 2 | 9 | 9 | 2 | 0 | 13 |
+| 90d | 2026-09-23 | 2 | 26 | 10 | 2 | 1 | 39 |
+| last180d | 2026-06-25 | 2 | 31 | 16 | 3 | 4 | 39 |
+| 360d | 2025-12-27 | 3 | 48 | 22 | 7 | 9 | 55 |
+| last720d | 2025-01-01 | 4 | 74 | 29 | 19 | 33 | 87 |
 
 ## Release assets
 
@@ -87,6 +87,17 @@ Lowest-scoring checks:
 | [py_spy-0.4.4.tar.gz](https://github.com/benfred/py-spy/releases/download/v0.4.4/py_spy-0.4.4.tar.gz) | 413.7 KiB | `native/unknown` |
 | [py_spy-0.4.4.tar.gz.publish.attestation](https://github.com/benfred/py-spy/releases/download/v0.4.4/py_spy-0.4.4.tar.gz.publish.attestation) | 9.2 KiB | `other` |
 
+## Distribution status
+
+Reported by **27** distros on [repology.org](https://repology.org/project/py-spy). **8** are ✅ on the latest upstream release, **13** are ⚠️ on an older version.
+
+| Distro | Version | Status |
+|--------|---------|--------|
+| Homebrew | `0.4.4` | ✅ latest |
+| Nix unstable | `0.4.4` | ✅ latest |
+| Void | `0.4.0` | ⚠️ outdated |
+| Alpine edge | `0.3.14` | ⚠️ outdated |
+
 ## Improve this data
 
 Install metadata for py-spy lives in the [x-cmd/install](https://github.com/x-cmd/install) index — a curated YAML package list that x-cmd consumes at install time. If `py-spy` is missing, out of date, or installs incorrectly, please open an issue or PR there:
@@ -96,4 +107,4 @@ Install metadata for py-spy lives in the [x-cmd/install](https://github.com/x-cm
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261221.yml` · 2026-12-21T06:27:02Z._
+_Snapshot: `data/card/261222.yml` · 2026-12-22T07:10:35Z._
