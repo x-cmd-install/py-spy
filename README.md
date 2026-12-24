@@ -47,22 +47,22 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 15,702 · **Forks**: 570 · **Open issues**: 427 · **Contributors**: 64
+- **Stars**: 15,706 · **Forks**: 570 · **Open issues**: 427 · **Contributors**: 64
 
 ## Totals (cumulative)
 
-- **Releases**: 25 · **Merged PRs**: 340 · **Open PRs**: 52 · **Closed issues**: 241 · **Open issues**: 186 · **Commits**: 605
+- **Releases**: 25 · **Merged PRs**: 340 · **Open PRs**: 53 · **Closed issues**: 241 · **Open issues**: 186 · **Commits**: 605
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-23 | 0 | 0 | 6 | 0 | 0 | 0 |
-| last60d | 2026-10-24 | 2 | 9 | 9 | 2 | 0 | 13 |
-| 90d | 2026-09-24 | 2 | 26 | 10 | 2 | 1 | 39 |
-| last180d | 2026-06-26 | 2 | 31 | 16 | 3 | 4 | 39 |
-| 360d | 2025-12-28 | 3 | 48 | 22 | 7 | 9 | 55 |
-| last720d | 2025-01-02 | 4 | 74 | 29 | 19 | 33 | 87 |
+| 30d | 2026-11-24 | 0 | 0 | 7 | 0 | 0 | 0 |
+| last60d | 2026-10-25 | 2 | 9 | 10 | 2 | 0 | 13 |
+| 90d | 2026-09-25 | 2 | 26 | 11 | 2 | 1 | 39 |
+| last180d | 2026-06-27 | 2 | 31 | 17 | 3 | 4 | 39 |
+| 360d | 2025-12-29 | 3 | 48 | 23 | 7 | 9 | 55 |
+| last720d | 2025-01-03 | 4 | 74 | 30 | 19 | 33 | 87 |
 
 ## Release assets
 
@@ -96,4 +96,4 @@ Install metadata for py-spy lives in the [x-cmd/install](https://github.com/x-cm
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261223.yml` · 2026-12-23T06:54:10Z._
+_Snapshot: `data/card/261224.yml` · 2026-12-24T06:49:04Z._
