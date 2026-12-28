@@ -47,7 +47,7 @@ x install py-spy
 
 ## 流行度
 
-- **Star**: 15,708 · **Fork**: 572 · **开放 issue**: 428 · **贡献者**: 64
+- **Star**: 15,709 · **Fork**: 572 · **开放 issue**: 428 · **贡献者**: 64
 
 ## 累计统计
 
@@ -57,12 +57,12 @@ x install py-spy
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-27 | 0 | 0 | 10 | 0 | 1 | 0 |
-| last60d | 2026-10-28 | 2 | 8 | 13 | 2 | 1 | 13 |
-| 90d | 2026-09-28 | 2 | 26 | 14 | 2 | 2 | 39 |
-| last180d | 2026-06-30 | 2 | 31 | 20 | 3 | 5 | 39 |
-| 360d | 2026-01-01 | 3 | 48 | 26 | 6 | 10 | 55 |
-| last720d | 2025-01-06 | 4 | 74 | 33 | 19 | 33 | 87 |
+| 30d | 2026-11-28 | 0 | 0 | 10 | 0 | 1 | 0 |
+| last60d | 2026-10-29 | 2 | 8 | 13 | 2 | 1 | 11 |
+| 90d | 2026-09-29 | 2 | 26 | 14 | 2 | 2 | 31 |
+| last180d | 2026-07-01 | 2 | 31 | 20 | 3 | 5 | 39 |
+| 360d | 2026-01-02 | 3 | 48 | 26 | 6 | 10 | 55 |
+| last720d | 2025-01-07 | 4 | 74 | 33 | 19 | 33 | 87 |
 
 ## Release 资产
 
@@ -87,17 +87,6 @@ x install py-spy
 | [py_spy-0.4.4.tar.gz](https://github.com/benfred/py-spy/releases/download/v0.4.4/py_spy-0.4.4.tar.gz) | 413.7 KiB | `native/unknown` |
 | [py_spy-0.4.4.tar.gz.publish.attestation](https://github.com/benfred/py-spy/releases/download/v0.4.4/py_spy-0.4.4.tar.gz.publish.attestation) | 9.2 KiB | `other` |
 
-## 发行版状态
-
-在 [repology.org](https://repology.org/project/py-spy) 上共有 **30** 个发行版报告此项目。**10** 个 ✅ 已是最新上游版本，**13** 个 ⚠️ 使用旧版本。
-
-| 发行版 | 版本 | 状态 |
-|--------|------|------|
-| Homebrew | `0.4.4` | ✅ latest |
-| Nix unstable | `0.4.4` | ✅ latest |
-| Void | `0.4.0` | ⚠️ outdated |
-| Alpine edge | `0.3.14` | ⚠️ outdated |
-
 ## 改进这些数据
 
 py-spy 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) 索引维护——这是一份由 x-cmd 在安装时读取的精选 YAML 包列表。如果 `py-spy` 缺失、过期，或安装行为有问题，欢迎在该 repo 提 issue 或 PR：
@@ -107,4 +96,4 @@ py-spy 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) �
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261227.yml` · 2026-12-27T06:55:41Z._
+_数据快照: `data/card/261228.yml` · 2026-12-28T07:34:22Z._
